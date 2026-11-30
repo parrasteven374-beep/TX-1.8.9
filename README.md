@@ -4,7 +4,7 @@ Colección de resource packs para **Minecraft Java 1.8.9**, de 8x a 512x, con fo
 
 ## Cómo usarlos
 
-1. Copia el `.zip` (sin descomprimir) a `%appdata%\.minecraftesourcepacks`.
+1. Copia el `.zip` (sin descomprimir) a `%appdata%\.minecraft\resourcepacks`.
 2. En el juego: **Opciones → Paquetes de recursos** y actívalo.
 3. Si dice "incompatible", suele cargar bien igual en 1.8.9.
 4. Para los de 128x o más, dale 2-3 GB de RAM a Java en el launcher y compara FPS con F3.
